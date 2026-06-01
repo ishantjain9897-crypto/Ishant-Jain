@@ -1,0 +1,6 @@
+{
+  "name": "Inprep",
+  "description": "A smart personalized schedule manager and study companion that optimizes study sessions, tracks progress and priorities, and utilizes Gemini AI for personalized recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
